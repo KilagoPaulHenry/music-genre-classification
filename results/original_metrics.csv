@@ -1,0 +1,6 @@
+model,metric,value
+decision_tree,test_accuracy,0.4677
+decision_tree,cv_accuracy,0.46685
+logistic_regression,test_accuracy,0.4785
+logistic_regression,cv_accuracy,0.484975
+kmeans,silhouette_score,0.42254127997855045
